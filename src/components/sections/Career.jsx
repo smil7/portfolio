@@ -47,14 +47,7 @@ const TransferRow = ({ item, open, onToggle }) => {
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
             className="overflow-hidden"
           >
-            <ul className="space-y-2 pb-6 md:ml-[9rem] md:max-w-3xl">
-              {item.bullets.map((b) => (
-                <li key={b} className="relative pl-6 text-chalk-dim">
-                  <span aria-hidden="true" className="absolute left-0 top-[0.6em] h-2 w-2 rounded-full bg-pitch" />
-                  {b}
-                </li>
-              ))}
-            </ul>
+            <p className="max-w-3xl pb-6 leading-relaxed text-chalk-dim md:ml-[9rem]">{item.summary}</p>
           </motion.div>
         )}
       </AnimatePresence>
