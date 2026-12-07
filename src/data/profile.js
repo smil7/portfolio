@@ -19,7 +19,8 @@ export const profile = {
     github: "https://github.com/smil7",
   },
   // Put resume.pdf in public/. BASE_URL keeps the path right on GitHub Pages.
-  resume: `${import.meta.env.BASE_URL}resume.pdf`,
+  // vite.config.js sets base "/portfolio" (no trailing slash), so add the slash if it's missing.
+  resume: `${import.meta.env.BASE_URL.replace(/\/?$/, "/")}resume.pdf`,
   bio: [
     "I'm an engineer who cares about the unglamorous part of AI: getting it out of the notebook and into the hands of people who rely on it every day. I spent a year on Sanofi's AI Platform Development team shipping LLM agent tooling, AWS infrastructure and CI/CD that engineers across the organization now use.",
     "I've finished an M.Eng. in Systems & Technology, specialized in Automation and Smart Systems at McMaster University, after a BSc in Computer Science from the University of Sharjah in the UAE. My favourite part of the job is sitting down with the people who use what I build, hearing where it hurts, and fixing it.",
