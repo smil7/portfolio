@@ -6,7 +6,7 @@ export const profile = {
   initials: "OA",
   role: "AI Engineer",
   headline:
-    "Engineer mindset, I love to build up the attack and provide assists to the strikers (developpers).",
+    "Engineer mindset, I love to build up the attack and provide assists to the strikers (developers).",
   lookingFor: [
     "AI Engineer",
     "ML Platform / MLOps Engineer",
