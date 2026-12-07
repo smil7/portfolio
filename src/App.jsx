@@ -19,11 +19,11 @@ function App() {
         <Navbar />
         <main id="main">
           <Hero />
+          <About />
           <Projects />
           <Career />
           <Skills />
           <Trophies />
-          <About />
           <Contact />
         </main>
         <Footer />
