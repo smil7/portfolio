@@ -1,35 +1,35 @@
-import { useState } from 'react';
-import './App.css'
-import { LoadingScreen } from './components/LoadingScreen'
-import { Navbar } from './components/NavBar';
-import { MobileMenu } from './components/MobileMenu';
-import { Home } from './components/sections/Home';
-import { About } from './components/sections/About'
-import {Projects} from './components/sections/Projects'
-import { Contact } from './components/sections/Contact';
-import { Publications } from './components/sections/Publications';
-import "./index.css"
+import { MotionConfig } from "framer-motion";
+import { Navbar } from "./components/layout/Navbar";
+import { Hero } from "./components/sections/Hero";
+import { Projects } from "./components/sections/Projects";
+import { Career } from "./components/sections/Career";
+import { Skills } from "./components/sections/Skills";
+import { Trophies } from "./components/sections/Trophies";
+import { About } from "./components/sections/About";
+import { Contact } from "./components/sections/Contact";
+import { Footer } from "./components/layout/Footer";
 
 function App() {
-  const [isLoaded, setIsLoaded] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
-
   return (
-    <> 
-      {!isLoaded && <LoadingScreen onComplete={() => setIsLoaded(true)} />} 
-      <div className={`min-h-screen transtition-opacity duration-700 ${
-        isLoaded ? "opacity-100" : "opacity:0"}
-        bg-black text-gray-100`}>
-          <Navbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
-          <MobileMenu menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
-          <Home />
-          <About />
+    // reducedMotion="user": framer-motion skips movement when the OS asks for reduced motion.
+    <MotionConfig reducedMotion="user">
+      {/* overflow-x-clip: slide-in elements start off to the side and must not widen the page. */}
+      <div className="grain min-h-screen overflow-x-clip">
+        <a href="#main" className="skip-link">Skip to content</a>
+        <Navbar />
+        <main id="main">
+          <Hero />
           <Projects />
-          <Publications />
+          <Career />
+          <Skills />
+          <Trophies />
+          <About />
           <Contact />
+        </main>
+        <Footer />
       </div>
-    </>
-  )
+    </MotionConfig>
+  );
 }
 
-export default App
+export default App;
