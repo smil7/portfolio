@@ -4,7 +4,7 @@ export const profile = {
   firstName: "Osama",
   lastName: "Abdulghani",
   initials: "OA",
-  role: "MLOps / AI Platform Engineer",
+  role: "AI Engineer",
   headline:
     "I build the platform that takes AI agents and ML models from prototype to production.",
   lookingFor: [
@@ -21,20 +21,20 @@ export const profile = {
   // Put resume.pdf in public/. BASE_URL keeps the path right on GitHub Pages.
   resume: `${import.meta.env.BASE_URL}resume.pdf`,
   bio: [
-    "I'm an engineer who cares about the unglamorous part of AI: getting it out of the notebook and into the hands of people who rely on it every day. I spent a year on Sanofi's MLOps Core Platform team shipping LLM agent tooling, AWS infrastructure and CI/CD that engineers across three regions now use.",
-    "I'm finishing an M.Eng. in Systems & Technology at McMaster University (4.0 GPA, December 2026), after a BSc in Computer Science from the University of Sharjah in the UAE. My favourite part of the job is sitting down with the people who use what I build, hearing where it hurts, and fixing it.",
+    "I'm an engineer who cares about the unglamorous part of AI: getting it out of the notebook and into the hands of people who rely on it every day. I spent a year on Sanofi's AI Platform Development team shipping LLM agent tooling, AWS infrastructure and CI/CD that engineers across the organization now use.",
+    "I've finished an M.Eng. in Systems & Technology, specialized in Automation and Smart Systems at McMaster University, after a BSc in Computer Science from the University of Sharjah in the UAE. My favourite part of the job is sitting down with the people who use what I build, hearing where it hurts, and fixing it.",
     "Off the clock you'll find me playing soccer, the game I enjoy most and the reason this site looks like a pitch.",
   ],
   community: [
-    "Co-founded the Cultural Club at the University of Sharjah and grew it to 300+ members, running large events like Global Days.",
+    "Co-founded a Palestinian Cultural Club at the University of Sharjah and grew it to 300+ members, running large events like Global Days.",
     "Organized events for GDSC and ACM student chapters.",
   ],
 };
 
 export const navLinks = [
+  { id: "about", label: "About" },
   { id: "projects", label: "Projects" },
   { id: "career", label: "Career" },
   { id: "skills", label: "Skills" },
-  { id: "about", label: "About" },
   { id: "contact", label: "Contact" },
 ];
