@@ -38,7 +38,7 @@ export const Trophies = () => (
               <p className="mt-2 text-sm text-chalk-dim">{t.issuer}</p>
               {t.url && (
                 <p className="mt-4 font-sub text-sm font-bold uppercase tracking-wider text-pitch">
-                  Read on Springer <span aria-hidden="true">↗</span>
+                  Link <span aria-hidden="true">↗</span>
                   <span className="sr-only"> (opens in a new tab)</span>
                 </p>
               )}
