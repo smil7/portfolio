@@ -39,7 +39,11 @@ export const Contact = () => {
         setStatus("sent");
         setForm(empty);
       })
-      .catch(() => setStatus("error"));
+      .catch((err) => {
+        // EmailJS rejects with { status, text }: log it so failures are diagnosable.
+        console.error("EmailJS send failed:", err?.status, err?.text ?? err);
+        setStatus("error");
+      });
   };
 
   return (
