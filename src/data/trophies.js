@@ -4,6 +4,8 @@ export const trophies = [
     kind: "Certification",
     title: "AWS Certified AI Practitioner",
     issuer: "Amazon Web Services",
+    year: "2026",
+    url: "https://www.credly.com/badges/904c2bf3-505f-48ae-9a60-0d2c44f00d76/linked_in_profile",
   },
   {
     id: "snowpro",
@@ -11,6 +13,7 @@ export const trophies = [
     title: "SnowPro Associate: Platform",
     issuer: "Snowflake",
     year: "2026",
+    url: "https://achieve.snowflake.com/f830bac1-ec7a-420d-b9bf-747d74780a31#acc.jGyDlNWa"
   },
   {
     id: "bart-paper",
